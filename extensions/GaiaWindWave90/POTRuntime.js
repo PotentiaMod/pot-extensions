@@ -1,8 +1,7 @@
 // Name: Runtime Tools
 // ID: POTRunTime
 // Description: Edits how well PotentiaMod's runtime is.
-// By: GaiaWindWave90 (Editor)
-// Original: Blocks from Garbomuffin, LilyMakesThings, Mio, and PenguinMod
+// By: GaiaWindWave90
 // License: MPL-2.0
 (function(Scratch) {
     const variables = {};
