@@ -320,7 +320,7 @@ class POTRuntime {
          },
           "---",
          {
-            opcode: "Reload",
+            opcode: "reload",
             blockType: Scratch.BlockType.COMMAND,
             text: 'Reload',
             disableMonitor: true,
