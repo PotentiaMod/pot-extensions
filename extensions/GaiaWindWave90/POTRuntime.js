@@ -48,7 +48,7 @@ class POTRuntime {
     return {
 		  id: "POTRuntime",
 		  name: "Runtime Tools",
-		  color1: "#7EDDFF",
+		  color1: "#DE8E00",
       blocks: [
           {
             opcode: 'loadExtension',
