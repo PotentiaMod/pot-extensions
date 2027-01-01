@@ -124,6 +124,10 @@
 		  color2: "#16008A",
 		  color3: "#7241CC",
 		  blocks: [
+		  {
+            blockType: BlockType.LABEL,
+            text: 'Sensing'
+          },
           {
           opcode: 'daysSincePokemonScarletViolet',
           blockType: Scratch.BlockType.REPORTER,
@@ -136,6 +140,7 @@
           blockType: Scratch.BlockType.BOOLEAN,
           text: 'Mobile?',
           disableMonitor: true,
+          extensions: ['colours_sensing']
            },
 		   {
           opcode: 'projectURL',
@@ -168,7 +173,10 @@
           },
           extensions: ['colours_sensing']
           },
-		   "---",
+		  {
+          blockType: BlockType.LABEL,
+          text: 'Events'
+          },
           {
           opcode: "always",
           blockType: Scratch.BlockType.EVENT,
@@ -231,7 +239,10 @@
           },
           extensions: ["colours_event"],
           },
-		   "---",
+		  {
+          blockType: BlockType.LABEL,
+          text: 'Looks'
+          },
        //Copied from DinosaurMod			
 	      {
           opcode: 'showAllsprites',
@@ -265,7 +276,10 @@
 			  text: 'Previous backdrop',
 	     	  extensions: ["colours_looks"],
 			},
-		   "---",
+		   {
+          blockType: BlockType.LABEL,
+          text: 'Motion'
+          },
           {
           opcode: 'middle',
           text: 'Go to the middle',
@@ -273,7 +287,10 @@
           blockType: BlockType.COMMAND,
           disableMonitor: false,
           },
-		  "---",
+		  {
+          blockType: BlockType.LABEL,
+          text: 'Operations/Strings'
+          },
 			{
 			  opcode: "newLine",
 			  blockType: Scratch.BlockType.REPORTER,
@@ -305,7 +322,10 @@
 			  disableMonitor: true,
 	     	  extensions: ["colours_operators"],
 			},
-		   "---",
+		   {
+          blockType: BlockType.LABEL,
+          text: 'Control'
+          },
           {
           opcode: 'waitMinutes',
           text: 'Wait [MINS] minutes',
